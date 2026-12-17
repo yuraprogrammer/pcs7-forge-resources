@@ -1,0 +1,4 @@
+"Hierarchy","Chart","Path","Name","Comment","Operating icon","Optional","Set as default","Author","Version","FID","LID","Sampling time (ms)","F-program sampling time (ms)","Function","Function name","Type","Support type-instance behavior",
+"PCS7_Forge_Lib\\CMT\","AN_MON",,"AN_MON","Analogue Value Monitoring",,"0","0",,,,,"1000",,"0",,"AN_MON",,
+"PCS7_Forge_Lib\\CMT\","AN_MON","AN_MON","MonAnL","Analog measurement monitoring - Large","1","0","0",,,,,,,"0",,"AN_MON",,
+"PCS7_Forge_Lib\\CMT\","AN_MON","AN_MON","PV","Analog input driver",,"1","1",,,,,,,"0",,"AN_MON",,

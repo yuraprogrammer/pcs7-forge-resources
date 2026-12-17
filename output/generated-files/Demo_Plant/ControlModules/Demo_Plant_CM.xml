@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Document xmlns="http://www.siemens.com/automation/2005/SimaticML">
+	<DocumentInfo FormatVersion="1.0" Tool="PCS7-Forge" UserName="PCS7-Forge" Created="2026-12-17T10:23:34"/>
+	<Project ID="{00000000-0000-0000-0000-000000000001}" Version="V3.0" ExportScope="CM/EM Generator;V2.3.9;40000000">
+		<ObjectList>
+			<PlantHierarchyFolder Name="TI-101" Type="ControlModule" ID="">
+				<AppId AppName="SIMATIC" Value=""/>
+				<AttributeList>
+					<Comment>Feed temperature</Comment>
+					<ControllerTargetPath>AS01</ControllerTargetPath>
+					<Hierarchy>Unit_100\Temperature</Hierarchy>
+					<ProcessTagType>AN_MON</ProcessTagType>
+					<SamplingTime>1000</SamplingTime>
+					<Variant>PV</Variant>
+					<Version>Version:</Version>
+				</AttributeList>
+			</PlantHierarchyFolder>
+			<PlantHierarchyFolder Name="TI-102" Type="ControlModule" ID="">
+				<AppId AppName="SIMATIC" Value=""/>
+				<AttributeList>
+					<Comment>Reactor inlet temperature</Comment>
+					<ControllerTargetPath>AS01</ControllerTargetPath>
+					<Hierarchy>Unit_100\Temperature</Hierarchy>
+					<ProcessTagType>AN_MON</ProcessTagType>
+					<SamplingTime>1000</SamplingTime>
+					<Variant>PV</Variant>
+					<Version>Version:</Version>
+				</AttributeList>
+			</PlantHierarchyFolder>
+			<PlantHierarchyFolder Name="TI-103" Type="ControlModule" ID="">
+				<AppId AppName="SIMATIC" Value=""/>
+				<AttributeList>
+					<Comment>Product cooler outlet temperature</Comment>
+					<ControllerTargetPath>AS01</ControllerTargetPath>
+					<Hierarchy>Unit_100\Temperature</Hierarchy>
+					<ProcessTagType>AN_MON</ProcessTagType>
+					<SamplingTime>1000</SamplingTime>
+					<Variant>PV</Variant>
+					<Version>Version:</Version>
+				</AttributeList>
+			</PlantHierarchyFolder>
+		</ObjectList>
+	</Project>
+</Document>

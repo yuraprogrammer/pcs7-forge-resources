@@ -1,0 +1,64 @@
+[ {
+  "id" : "range-min",
+  "displayName" : "Range Min",
+  "mappings" : [ {
+    "kind" : "CMT",
+    "templateCode" : "AN_MON",
+    "target" : "MonAnL\\PV_Low",
+    "property" : "Value"
+  } ]
+}, {
+  "id" : "range-max",
+  "displayName" : "Range Max",
+  "mappings" : [ {
+    "kind" : "CMT",
+    "templateCode" : "AN_MON",
+    "target" : "MonAnL\\PV_High",
+    "property" : "Value"
+  } ]
+}, {
+  "id" : "engineering-unit",
+  "displayName" : "Engineering Unit",
+  "mappings" : [ {
+    "kind" : "CMT",
+    "templateCode" : "AN_MON",
+    "target" : "MonAnL\\PV_Unit",
+    "property" : "Value"
+  } ]
+}, {
+  "id" : "warning-high",
+  "displayName" : "Warning High",
+  "mappings" : [ {
+    "kind" : "CMT",
+    "templateCode" : "AN_MON",
+    "target" : "MonAnL\\PV_WH_Lim",
+    "property" : "Value"
+  } ]
+}, {
+  "id" : "alarm-high",
+  "displayName" : "Alarm High",
+  "mappings" : [ {
+    "kind" : "CMT",
+    "templateCode" : "AN_MON",
+    "target" : "MonAnL\\PV_AH_Lim",
+    "property" : "Value"
+  } ]
+}, {
+  "id" : "warning-high-enable",
+  "displayName" : "Warning High Enable",
+  "mappings" : [ {
+    "kind" : "CMT",
+    "templateCode" : "AN_MON",
+    "target" : "MonAnL\\PV_WH_En",
+    "property" : "Value"
+  } ]
+}, {
+  "id" : "alarm-high-enable",
+  "displayName" : "Alarm High Enable",
+  "mappings" : [ {
+    "kind" : "CMT",
+    "templateCode" : "AN_MON",
+    "target" : "MonAnL\\PV_AH_En",
+    "property" : "Value"
+  } ]
+} ]
